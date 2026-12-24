@@ -1,0 +1,12 @@
+材質照片來源（全部 CC0：可免費商用、可修改、不需標示來源）
+下載日期：2026-12-15，經裁切、調色、加光影後存成這個資料夾的 .jpg
+
+wood.jpg、planks.jpg、frame.jpg、peg.jpg ← Poly Haven「Rosewood Veneer 1」（rosewood_veneer1），花梨山紋；
+    所有木頭用同一種木料。frame.jpg 做成 45 度格角榫外框，planks.jpg 是頁首的三塊拼板
+（Poly Haven「Sapele Veneer」也下載過，目前沒有使用）
+paper.jpg             ← ambientCG「Paper002」，只留紙纖維明暗，疊在便利貼顏色上
+kraft.jpg             ← ambientCG「Paper006」，工具卡的厚牛皮卡紙
+cork.jpg              ← ambientCG「Cork004」，軟木板
+
+https://polyhaven.com/license
+https://docs.ambientcg.com/license/
