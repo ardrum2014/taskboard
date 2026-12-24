@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生輔組公布欄</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iansui&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/wood.css"><!-- 木質主題：只改外觀，拿掉這行就回到原本的深藍布面 -->
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <b class="brand" id="brand">生輔組公布欄</b>
+    <nav class="menus" id="menus" aria-label="工具選單"></nav>
+    <div class="top-right">
+      <span class="today" id="today"></span>
+      <div class="dd dd-right">
+        <button type="button" class="ddbtn" aria-haspopup="true">設定 <span aria-hidden="true">▾</span></button>
+        <div class="panel">
+          <label class="panel-row"><input type="checkbox" id="showDone"> 顯示已完成的便利貼</label>
+          <button type="button" class="panel-row" id="btnExport">匯出備份（.json）</button>
+          <label class="panel-row" for="fileImport">匯入備份…</label>
+          <input type="file" id="fileImport" accept=".json,application/json" hidden>
+          <button type="button" class="panel-row danger" id="btnClearDone">清掉已完成的便利貼</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="board" id="board"></main>
+
+<section class="ws" id="ws" aria-label="工作區" hidden>
+  <div class="ws-bar">
+    <button type="button" class="ws-back" id="wsBack">← 回公布欄</button>
+    <div class="ws-tabs" id="wsTabs" role="tablist" aria-label="已開啟的工具"></div>
+    <div class="ws-tools">
+      <button type="button" class="ws-ic" id="wsReload" title="重新載入" aria-label="重新載入">↻</button>
+      <a class="ws-ic" id="wsPop" href="#" target="_blank" rel="noopener" title="用新分頁開啟" aria-label="用新分頁開啟">↗</a>
+    </div>
+  </div>
+  <div class="ws-frames" id="wsFrames"></div>
+</section>
+
+<footer class="dock-wrap">
+  <nav class="dock" id="dock" aria-label="常用工具"></nav>
+  <p class="hint">資料只存在這台電腦的瀏覽器裡。換電腦前請用「設定 → 匯出備份」。</p>
+</footer>
+
+<dialog id="editor">
+  <form method="dialog" id="editForm">
+    <h2 id="editTitle">新增便利貼</h2>
+    <label>分類
+      <select id="fCat">
+        <option value="remind">任務提醒</option>
+        <option value="admin">行政事務</option>
+        <option value="teach">教學工作</option>
+        <option value="plan">計畫案</option>
+      </select>
+    </label>
+    <label>事項 <input id="fTitle" required maxlength="40" placeholder="例如：受理通知函 115-07"></label>
+    <label>備註 <input id="fNote" maxlength="60" placeholder="例如：用霸凌表件產生器"></label>
+    <fieldset class="steps" id="fSteps" hidden>
+      <legend>階段與期限（名稱可改，用不到的留空）</legend>
+    </fieldset>
+    <div class="two">
+      <label id="fDueWrap">期限 <input type="date" id="fDue"></label>
+      <label>點便利貼開啟 <select id="fTool"></select></label>
+    </div>
+    <div class="actions">
+      <button type="button" class="btn ghost danger" id="btnDelete">刪除</button>
+      <button type="button" class="btn ghost" id="btnDone">標為完成</button>
+      <span class="grow"></span>
+      <button type="button" class="btn ghost" id="btnCancel">取消</button>
+      <button type="submit" class="btn" id="btnSave">儲存</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 工作日計算用的辦公日曆，直接用霸凌表件網站的檔案，兩邊一起更新 -->
+<script src="https://ardrum2014.github.io/nobully/holidays.js"></script>
+<script src="https://ardrum2014.github.io/nobully/offdays.js"></script>
+<script src="js/config.js"></script>
+<script src="js/sources.js"></script>
+<script src="js/app.js"></script>
+<script src="js/wood.js"></script><!-- 木質主題：底部木釘座 -->
+</body>
+</html>
