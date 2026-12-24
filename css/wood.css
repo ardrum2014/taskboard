@@ -1,0 +1,231 @@
+/* =========================================================
+   生輔組公布欄：木質主題（2026-12-15）
+   疊在 style.css 上面，只改外觀，不動資料與功能。
+   舊磚牆＋紅花梨木（Poly Haven CC0 照片）＋軟木板＋紙質便利貼。
+   材質圖在 css/tex/，來源與授權見 css/tex/來源與授權.txt。
+   和 網站原始碼/_共用樣式/nn-style.css 是同一套設計。
+   ========================================================= */
+:root {
+  --remind: #f1d98c; --admin: #bccfe0; --teach: #ecb98a; --plan: #bfd3a0;   /* 便利貼顏色：比原本淡一點，像真的紙 */
+  --red: #a8322a;
+  --ink: #2a1f17;
+  --paper: #f5eddc;
+  --wood: #8c3f27;
+  --burn: #1a0703;            /* 雷刻字 */
+  --serif: 'Noto Serif TC', 'Noto Sans TC', serif;
+  --veil: linear-gradient(rgba(156,74,46,.45), rgba(156,74,46,.45));   /* 有字的木面：讓山紋淡一點 */
+  --brick-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='244' height='120' viewBox='0 0 244 120'%3E%3Cfilter id='m' filterUnits='userSpaceOnUse' x='-244' y='-120' width='732' height='360' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .2  0 0 0 0 .15  0 0 0 0 .1  0 0 0 1.4 -.55'/%3E%3C/filter%3E%3Cfilter id='b' filterUnits='userSpaceOnUse' x='-244' y='-120' width='732' height='360' color-interpolation-filters='sRGB'%3E%3CfeGaussianBlur in='SourceAlpha' stdDeviation='1.4' result='a'/%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' seed='9' result='n'/%3E%3CfeColorMatrix in='n' values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  .5 0 0 0 0' result='na'/%3E%3CfeComposite in='a' in2='na' operator='arithmetic' k2='1' k3='.45' result='h'/%3E%3CfeDiffuseLighting in='h' surfaceScale='3.2' diffuseConstant='1.25' lighting-color='%23fff' result='l'%3E%3CfeDistantLight azimuth='235' elevation='48'/%3E%3C/feDiffuseLighting%3E%3CfeBlend in='SourceGraphic' in2='l' mode='multiply' result='c'/%3E%3CfeComposite in='c' in2='SourceAlpha' operator='in' result='lit'/%3E%3CfeOffset in='SourceAlpha' dx='.8' dy='1.6' result='o'/%3E%3CfeGaussianBlur in='o' stdDeviation='1' result='ob'/%3E%3CfeFlood flood-color='%231c0d06' flood-opacity='.75'/%3E%3CfeComposite in2='ob' operator='in' result='sh'/%3E%3CfeMerge%3E%3CfeMergeNode in='sh'/%3E%3CfeMergeNode in='lit'/%3E%3C/feMerge%3E%3C/filter%3E%3Crect x='-244' y='-120' width='732' height='360' fill='%23b4a081'/%3E%3Crect x='-244' y='-120' width='732' height='360' filter='url%28%23m%29'/%3E%3Cg filter='url%28%23b%29'%3E%3Crect x='-242.5' y='-118.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-181.5' y='-118.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='-120.5' y='-118.5' width='58' height='27' rx='2' fill='%238a4a37'/%3E%3Crect x='-59.5' y='-118.5' width='58' height='27' rx='2' fill='%237a4130'/%3E%3Crect x='-273.0' y='-88.5' width='58' height='27' rx='0.8' fill='%2394503a'/%3E%3Crect x='-212.0' y='-88.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='-151.0' y='-88.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='-90.0' y='-88.5' width='58' height='27' rx='0.8' fill='%238a4a37'/%3E%3Crect x='-41.0' y='-67.5' width='9' height='4' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-29.0' y='-88.5' width='58' height='27' rx='2' fill='%2394503a'/%3E%3Crect x='-242.5' y='-58.5' width='58' height='27' rx='1.2' fill='%239a5a43'/%3E%3Crect x='-181.5' y='-58.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-120.5' y='-58.5' width='58' height='27' rx='1.2' fill='%236f3322'/%3E%3Crect x='-59.5' y='-58.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-58.5' y='-58.5' width='10' height='5' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-273.0' y='-28.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='-212.0' y='-28.5' width='58' height='27' rx='1.2' fill='%23a0583e'/%3E%3Crect x='-151.0' y='-28.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-90.0' y='-28.5' width='58' height='27' rx='1.2' fill='%237d3a27'/%3E%3Crect x='-29.0' y='-28.5' width='58' height='27' rx='1.2' fill='%237a4130'/%3E%3Crect x='20.0' y='-28.5' width='10' height='3' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-242.5' y='1.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-181.5' y='1.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='-120.5' y='1.5' width='58' height='27' rx='2' fill='%238a4a37'/%3E%3Crect x='-59.5' y='1.5' width='58' height='27' rx='2' fill='%237a4130'/%3E%3Crect x='-273.0' y='31.5' width='58' height='27' rx='0.8' fill='%2394503a'/%3E%3Crect x='-212.0' y='31.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='-151.0' y='31.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='-90.0' y='31.5' width='58' height='27' rx='0.8' fill='%238a4a37'/%3E%3Crect x='-41.0' y='52.5' width='9' height='4' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-29.0' y='31.5' width='58' height='27' rx='2' fill='%2394503a'/%3E%3Crect x='-242.5' y='61.5' width='58' height='27' rx='1.2' fill='%239a5a43'/%3E%3Crect x='-181.5' y='61.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-120.5' y='61.5' width='58' height='27' rx='1.2' fill='%236f3322'/%3E%3Crect x='-59.5' y='61.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-58.5' y='61.5' width='10' height='5' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-273.0' y='91.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='-212.0' y='91.5' width='58' height='27' rx='1.2' fill='%23a0583e'/%3E%3Crect x='-151.0' y='91.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-90.0' y='91.5' width='58' height='27' rx='1.2' fill='%237d3a27'/%3E%3Crect x='-29.0' y='91.5' width='58' height='27' rx='1.2' fill='%237a4130'/%3E%3Crect x='20.0' y='91.5' width='10' height='3' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-242.5' y='121.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-181.5' y='121.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='-120.5' y='121.5' width='58' height='27' rx='2' fill='%238a4a37'/%3E%3Crect x='-59.5' y='121.5' width='58' height='27' rx='2' fill='%237a4130'/%3E%3Crect x='-273.0' y='151.5' width='58' height='27' rx='0.8' fill='%2394503a'/%3E%3Crect x='-212.0' y='151.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='-151.0' y='151.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='-90.0' y='151.5' width='58' height='27' rx='0.8' fill='%238a4a37'/%3E%3Crect x='-41.0' y='172.5' width='9' height='4' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-29.0' y='151.5' width='58' height='27' rx='2' fill='%2394503a'/%3E%3Crect x='-242.5' y='181.5' width='58' height='27' rx='1.2' fill='%239a5a43'/%3E%3Crect x='-181.5' y='181.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-120.5' y='181.5' width='58' height='27' rx='1.2' fill='%236f3322'/%3E%3Crect x='-59.5' y='181.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-58.5' y='181.5' width='10' height='5' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-273.0' y='211.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='-212.0' y='211.5' width='58' height='27' rx='1.2' fill='%23a0583e'/%3E%3Crect x='-151.0' y='211.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='-90.0' y='211.5' width='58' height='27' rx='1.2' fill='%237d3a27'/%3E%3Crect x='-29.0' y='211.5' width='58' height='27' rx='1.2' fill='%237a4130'/%3E%3Crect x='20.0' y='211.5' width='10' height='3' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='1.5' y='-118.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='62.5' y='-118.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='123.5' y='-118.5' width='58' height='27' rx='2' fill='%238a4a37'/%3E%3Crect x='184.5' y='-118.5' width='58' height='27' rx='2' fill='%237a4130'/%3E%3Crect x='-29.0' y='-88.5' width='58' height='27' rx='0.8' fill='%2394503a'/%3E%3Crect x='32.0' y='-88.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='93.0' y='-88.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='154.0' y='-88.5' width='58' height='27' rx='0.8' fill='%238a4a37'/%3E%3Crect x='203.0' y='-67.5' width='9' height='4' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='215.0' y='-88.5' width='58' height='27' rx='2' fill='%2394503a'/%3E%3Crect x='1.5' y='-58.5' width='58' height='27' rx='1.2' fill='%239a5a43'/%3E%3Crect x='62.5' y='-58.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='123.5' y='-58.5' width='58' height='27' rx='1.2' fill='%236f3322'/%3E%3Crect x='184.5' y='-58.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='185.5' y='-58.5' width='10' height='5' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-29.0' y='-28.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='32.0' y='-28.5' width='58' height='27' rx='1.2' fill='%23a0583e'/%3E%3Crect x='93.0' y='-28.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='154.0' y='-28.5' width='58' height='27' rx='1.2' fill='%237d3a27'/%3E%3Crect x='215.0' y='-28.5' width='58' height='27' rx='1.2' fill='%237a4130'/%3E%3Crect x='264.0' y='-28.5' width='10' height='3' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='1.5' y='1.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='62.5' y='1.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='123.5' y='1.5' width='58' height='27' rx='2' fill='%238a4a37'/%3E%3Crect x='184.5' y='1.5' width='58' height='27' rx='2' fill='%237a4130'/%3E%3Crect x='-29.0' y='31.5' width='58' height='27' rx='0.8' fill='%2394503a'/%3E%3Crect x='32.0' y='31.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='93.0' y='31.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='154.0' y='31.5' width='58' height='27' rx='0.8' fill='%238a4a37'/%3E%3Crect x='203.0' y='52.5' width='9' height='4' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='215.0' y='31.5' width='58' height='27' rx='2' fill='%2394503a'/%3E%3Crect x='1.5' y='61.5' width='58' height='27' rx='1.2' fill='%239a5a43'/%3E%3Crect x='62.5' y='61.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='123.5' y='61.5' width='58' height='27' rx='1.2' fill='%236f3322'/%3E%3Crect x='184.5' y='61.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='185.5' y='61.5' width='10' height='5' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-29.0' y='91.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='32.0' y='91.5' width='58' height='27' rx='1.2' fill='%23a0583e'/%3E%3Crect x='93.0' y='91.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='154.0' y='91.5' width='58' height='27' rx='1.2' fill='%237d3a27'/%3E%3Crect x='215.0' y='91.5' width='58' height='27' rx='1.2' fill='%237a4130'/%3E%3Crect x='264.0' y='91.5' width='10' height='3' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='1.5' y='121.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='62.5' y='121.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='123.5' y='121.5' width='58' height='27' rx='2' fill='%238a4a37'/%3E%3Crect x='184.5' y='121.5' width='58' height='27' rx='2' fill='%237a4130'/%3E%3Crect x='-29.0' y='151.5' width='58' height='27' rx='0.8' fill='%2394503a'/%3E%3Crect x='32.0' y='151.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='93.0' y='151.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='154.0' y='151.5' width='58' height='27' rx='0.8' fill='%238a4a37'/%3E%3Crect x='203.0' y='172.5' width='9' height='4' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='215.0' y='151.5' width='58' height='27' rx='2' fill='%2394503a'/%3E%3Crect x='1.5' y='181.5' width='58' height='27' rx='1.2' fill='%239a5a43'/%3E%3Crect x='62.5' y='181.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='123.5' y='181.5' width='58' height='27' rx='1.2' fill='%236f3322'/%3E%3Crect x='184.5' y='181.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='185.5' y='181.5' width='10' height='5' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='-29.0' y='211.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='32.0' y='211.5' width='58' height='27' rx='1.2' fill='%23a0583e'/%3E%3Crect x='93.0' y='211.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='154.0' y='211.5' width='58' height='27' rx='1.2' fill='%237d3a27'/%3E%3Crect x='215.0' y='211.5' width='58' height='27' rx='1.2' fill='%237a4130'/%3E%3Crect x='264.0' y='211.5' width='10' height='3' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='245.5' y='-118.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='306.5' y='-118.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='367.5' y='-118.5' width='58' height='27' rx='2' fill='%238a4a37'/%3E%3Crect x='428.5' y='-118.5' width='58' height='27' rx='2' fill='%237a4130'/%3E%3Crect x='215.0' y='-88.5' width='58' height='27' rx='0.8' fill='%2394503a'/%3E%3Crect x='276.0' y='-88.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='337.0' y='-88.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='398.0' y='-88.5' width='58' height='27' rx='0.8' fill='%238a4a37'/%3E%3Crect x='447.0' y='-67.5' width='9' height='4' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='459.0' y='-88.5' width='58' height='27' rx='2' fill='%2394503a'/%3E%3Crect x='245.5' y='-58.5' width='58' height='27' rx='1.2' fill='%239a5a43'/%3E%3Crect x='306.5' y='-58.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='367.5' y='-58.5' width='58' height='27' rx='1.2' fill='%236f3322'/%3E%3Crect x='428.5' y='-58.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='429.5' y='-58.5' width='10' height='5' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='215.0' y='-28.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='276.0' y='-28.5' width='58' height='27' rx='1.2' fill='%23a0583e'/%3E%3Crect x='337.0' y='-28.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='398.0' y='-28.5' width='58' height='27' rx='1.2' fill='%237d3a27'/%3E%3Crect x='459.0' y='-28.5' width='58' height='27' rx='1.2' fill='%237a4130'/%3E%3Crect x='508.0' y='-28.5' width='10' height='3' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='245.5' y='1.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='306.5' y='1.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='367.5' y='1.5' width='58' height='27' rx='2' fill='%238a4a37'/%3E%3Crect x='428.5' y='1.5' width='58' height='27' rx='2' fill='%237a4130'/%3E%3Crect x='215.0' y='31.5' width='58' height='27' rx='0.8' fill='%2394503a'/%3E%3Crect x='276.0' y='31.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='337.0' y='31.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='398.0' y='31.5' width='58' height='27' rx='0.8' fill='%238a4a37'/%3E%3Crect x='447.0' y='52.5' width='9' height='4' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='459.0' y='31.5' width='58' height='27' rx='2' fill='%2394503a'/%3E%3Crect x='245.5' y='61.5' width='58' height='27' rx='1.2' fill='%239a5a43'/%3E%3Crect x='306.5' y='61.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='367.5' y='61.5' width='58' height='27' rx='1.2' fill='%236f3322'/%3E%3Crect x='428.5' y='61.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='429.5' y='61.5' width='10' height='5' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='215.0' y='91.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='276.0' y='91.5' width='58' height='27' rx='1.2' fill='%23a0583e'/%3E%3Crect x='337.0' y='91.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='398.0' y='91.5' width='58' height='27' rx='1.2' fill='%237d3a27'/%3E%3Crect x='459.0' y='91.5' width='58' height='27' rx='1.2' fill='%237a4130'/%3E%3Crect x='508.0' y='91.5' width='10' height='3' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='245.5' y='121.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='306.5' y='121.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='367.5' y='121.5' width='58' height='27' rx='2' fill='%238a4a37'/%3E%3Crect x='428.5' y='121.5' width='58' height='27' rx='2' fill='%237a4130'/%3E%3Crect x='215.0' y='151.5' width='58' height='27' rx='0.8' fill='%2394503a'/%3E%3Crect x='276.0' y='151.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='337.0' y='151.5' width='58' height='27' rx='0.8' fill='%236f3322'/%3E%3Crect x='398.0' y='151.5' width='58' height='27' rx='0.8' fill='%238a4a37'/%3E%3Crect x='447.0' y='172.5' width='9' height='4' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='459.0' y='151.5' width='58' height='27' rx='2' fill='%2394503a'/%3E%3Crect x='245.5' y='181.5' width='58' height='27' rx='1.2' fill='%239a5a43'/%3E%3Crect x='306.5' y='181.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='367.5' y='181.5' width='58' height='27' rx='1.2' fill='%236f3322'/%3E%3Crect x='428.5' y='181.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='429.5' y='181.5' width='10' height='5' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3Crect x='215.0' y='211.5' width='58' height='27' rx='0.8' fill='%237a4130'/%3E%3Crect x='276.0' y='211.5' width='58' height='27' rx='1.2' fill='%23a0583e'/%3E%3Crect x='337.0' y='211.5' width='58' height='27' rx='0.8' fill='%2368301f'/%3E%3Crect x='398.0' y='211.5' width='58' height='27' rx='1.2' fill='%237d3a27'/%3E%3Crect x='459.0' y='211.5' width='58' height='27' rx='1.2' fill='%237a4130'/%3E%3Crect x='508.0' y='211.5' width='10' height='3' rx='1.5' fill='%23000' fill-opacity='0'/%3E%3C/g%3E%3Crect x='-212.0' y='-88.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.18'/%3E%3Crect x='-90.0' y='-88.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.27'/%3E%3Crect x='-29.0' y='-88.5' width='58' height='27' rx='2' fill='%23e6d8c2' opacity='0.28'/%3E%3Crect x='-151.0' y='-28.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.22'/%3E%3Crect x='-212.0' y='31.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.18'/%3E%3Crect x='-90.0' y='31.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.27'/%3E%3Crect x='-29.0' y='31.5' width='58' height='27' rx='2' fill='%23e6d8c2' opacity='0.28'/%3E%3Crect x='-151.0' y='91.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.22'/%3E%3Crect x='-212.0' y='151.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.18'/%3E%3Crect x='-90.0' y='151.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.27'/%3E%3Crect x='-29.0' y='151.5' width='58' height='27' rx='2' fill='%23e6d8c2' opacity='0.28'/%3E%3Crect x='-151.0' y='211.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.22'/%3E%3Crect x='32.0' y='-88.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.18'/%3E%3Crect x='154.0' y='-88.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.27'/%3E%3Crect x='215.0' y='-88.5' width='58' height='27' rx='2' fill='%23e6d8c2' opacity='0.28'/%3E%3Crect x='93.0' y='-28.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.22'/%3E%3Crect x='32.0' y='31.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.18'/%3E%3Crect x='154.0' y='31.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.27'/%3E%3Crect x='215.0' y='31.5' width='58' height='27' rx='2' fill='%23e6d8c2' opacity='0.28'/%3E%3Crect x='93.0' y='91.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.22'/%3E%3Crect x='32.0' y='151.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.18'/%3E%3Crect x='154.0' y='151.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.27'/%3E%3Crect x='215.0' y='151.5' width='58' height='27' rx='2' fill='%23e6d8c2' opacity='0.28'/%3E%3Crect x='93.0' y='211.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.22'/%3E%3Crect x='276.0' y='-88.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.18'/%3E%3Crect x='398.0' y='-88.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.27'/%3E%3Crect x='459.0' y='-88.5' width='58' height='27' rx='2' fill='%23e6d8c2' opacity='0.28'/%3E%3Crect x='337.0' y='-28.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.22'/%3E%3Crect x='276.0' y='31.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.18'/%3E%3Crect x='398.0' y='31.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.27'/%3E%3Crect x='459.0' y='31.5' width='58' height='27' rx='2' fill='%23e6d8c2' opacity='0.28'/%3E%3Crect x='337.0' y='91.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.22'/%3E%3Crect x='276.0' y='151.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.18'/%3E%3Crect x='398.0' y='151.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.27'/%3E%3Crect x='459.0' y='151.5' width='58' height='27' rx='2' fill='%23e6d8c2' opacity='0.28'/%3E%3Crect x='337.0' y='211.5' width='58' height='27' rx='0.8' fill='%23e6d8c2' opacity='0.22'/%3E%3C/svg%3E");
+  --grime: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1  0 0 0 0 .07  0 0 0 0 .05  0 0 0 1.8 -.6'/%3E%3C/filter%3E%3Cfilter id='w' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.02' numOctaves='3' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .9  0 0 0 0 .86  0 0 0 0 .78  0 0 0 1.2 -.86'/%3E%3C/filter%3E%3Crect width='520' height='520' filter='url%28%23g%29'/%3E%3Crect width='520' height='520' filter='url%28%23w%29'/%3E%3C/svg%3E");
+}
+body {
+  background-color: #6d3a2a; background-image: var(--grime), var(--brick-tile); background-size: 520px 520px, 244px 120px;
+  color: var(--ink); font-family: var(--serif);
+}
+:focus-visible { outline-color: #2f5350; }
+
+/* 雷刻字：燒焦的黑褐色，筆畫加粗，下緣受光、上緣陰影 */
+.brand, .ddbtn, .today, .lane-head b, .lane-head span, .lane-head .add-sm, .ws-back, .ws-ic, .dock .lb {
+  color: var(--burn);
+  -webkit-text-stroke: .6px var(--burn); paint-order: stroke fill;
+  text-shadow: 0 1px 0 rgba(255,214,190,.5), 0 -1px 0 rgba(0,0,0,.35), 0 0 2px rgba(40,8,2,.65);
+}
+
+/* ---------- 頁首：三塊橫拼的紅花梨木板 ---------- */
+.top {
+  background: #7c3826; background-image: linear-gradient(rgba(150,70,44,.42), rgba(150,70,44,.42)), url("tex/planks.jpg");
+  background-size: auto, 700px 225px;
+  border-top: 3px solid #2a1a10; border-bottom: 5px solid #24160d; box-shadow: 0 6px 10px -4px rgba(0,0,0,.55);
+}
+.brand {
+  font-size: 24px; letter-spacing: .12em; padding: 2px 14px; margin: 4px 18px 4px 4px;
+  background: var(--wood); background-image: var(--veil), url("tex/wood.jpg"); background-size: auto, 700px 700px; background-position: 0 0, -380px -70px;
+  border: 2px solid rgba(40,8,2,.85); outline: 1px solid rgba(40,8,2,.7); outline-offset: 3px;
+  box-shadow: 0 1px 0 rgba(255,214,190,.45), inset 0 1px 0 rgba(255,214,190,.45);
+}
+.ddbtn { font-family: var(--hand); font-weight: 400; font-size: 17px; background: transparent; border: 0; border-radius: 4px; }
+/* 滑過或打開：像刻進木頭的凹槽 */
+.dd:hover > .ddbtn, .dd:focus-within > .ddbtn, .dd.open > .ddbtn {
+  color: var(--burn); background: rgba(40,8,2,.16); border: 0;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,.4), 0 1px 0 rgba(255,214,190,.35);
+}
+.today { font-size: 15px; }
+/* 下拉選單：宣紙 */
+.panel {
+  background: #f5eddc url("tex/paper.jpg") 0 0 / 300px auto; background-blend-mode: multiply;
+  border: 1px solid #c4ad86; border-radius: 3px; box-shadow: 0 16px 30px rgba(0,0,0,.45);
+}
+.panel a, .panel-row { border-radius: 3px; }
+.panel a:hover, .panel a:focus-visible, .panel-row:hover { background: rgba(196,173,134,.32); }
+.panel .sw { border-radius: 4px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
+.panel small { color: #5b4a36; }
+.panel-row input { accent-color: #2f5350; }
+
+/* ---------- 公布欄本體：紅花梨格角榫外框＋軟木板 ---------- */
+.board {
+  width: calc(100% - 32px); margin: 20px auto 0; padding: 10px 18px 4px;
+  border: 30px solid #6e2c1a; border-image: url("tex/frame.jpg") 60 stretch;
+  background: #a8743f url("tex/cork.jpg") 0 0 / 320px 320px;
+  box-shadow: 0 2px 0 #2e0f06, 0 3px 0 rgba(0,0,0,.35), 0 18px 24px -10px rgba(0,0,0,.7), inset 0 5px 9px rgba(0,0,0,.55), inset 0 0 0 1px rgba(0,0,0,.35);
+}
+/* 每一排的標題：掛在軟木上的木牌 */
+.lane-head {
+  width: fit-content; max-width: 100%; margin-top: 10px; padding: 2px 6px 2px 14px; gap: 10px; border-radius: 3px;
+  background: var(--wood); background-image: var(--veil), url("tex/wood.jpg"); background-size: auto, 700px 700px; background-position: 0 0, -500px -20px;
+  border: 1px solid rgba(40,8,2,.6);
+  box-shadow: 0 4px 5px -1px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,214,190,.4), inset 0 -2px 0 rgba(0,0,0,.25);
+}
+.lane-head b { font-family: var(--hand); font-weight: 400; font-size: 20px; }
+.lane-head span { font-size: 14px; }
+.lane-head > * { flex: none; white-space: nowrap; }
+.lane-head .chip { width: 12px; height: 12px; border-radius: 50%; box-shadow: inset 0 1px 2px rgba(0,0,0,.45), 0 1px 0 rgba(255,214,190,.4); }   /* 鑲在木牌上的色點 */
+.lane-head .add-sm { margin-left: 6px; min-height: 36px; font-family: var(--hand); font-size: 16px; border-radius: 3px; }
+.lane-head .add-sm:hover { color: var(--burn); background: rgba(40,8,2,.14); box-shadow: inset 0 1px 3px rgba(0,0,0,.35); }
+.lane { scrollbar-color: rgba(60,25,10,.55) transparent; padding-top: 22px; }
+
+/* ---------- 便利貼：紙纖維、下緣微翹、塑膠圖釘 ---------- */
+.note {
+  background-image:
+    linear-gradient(170deg, rgba(255,255,255,.18), rgba(255,255,255,0) 30%),
+    linear-gradient(to top, rgba(60,40,10,.10), rgba(60,40,10,0) 22%),
+    url("tex/paper.jpg");
+  background-size: auto, auto, 260px auto;
+  background-blend-mode: normal, normal, multiply;
+  border-radius: 1px 1px 2px 2px / 1px 1px 6px 6px;
+  box-shadow: 0 1px 1px rgba(0,0,0,.25), 0 12px 10px -9px rgba(0,0,0,.65), 4px 14px 14px -12px rgba(0,0,0,.4);
+}
+.note:hover, .note:focus-within { box-shadow: 0 2px 2px rgba(0,0,0,.2), 0 24px 24px -10px rgba(0,0,0,.6); }
+.note .pin {
+  --pin: var(--red);
+  width: 16px; height: 16px; margin-left: -8px; top: 7px;
+  background:
+    radial-gradient(circle at 34% 30%, rgba(255,255,255,.85) 0 1.6px, rgba(255,255,255,0) 3px),
+    radial-gradient(circle at 40% 36%, color-mix(in srgb, var(--pin) 70%, #fff) 0, var(--pin) 45%, color-mix(in srgb, var(--pin) 60%, #000) 100%);
+  box-shadow: 2px 4px 3px rgba(0,0,0,.45), 4px 7px 6px rgba(0,0,0,.2);
+}
+.note.auto .pin { --pin: #2f5350; }   /* 自動帶入的提醒：深綠圖釘 */
+.note .meta { font-family: var(--serif); }
+.note .src { font-family: var(--serif); background: rgba(60,30,10,.12); border-radius: 2px; }
+.note .tick { border-color: rgba(42,31,23,.45); }
+.note.done .tick { background: var(--ink); border-color: var(--ink); }
+.note .due.hot { color: #9a1e14; }
+.note.add {
+  background: rgba(40,15,5,.1); background-image: none; border: 2px dashed rgba(255,240,220,.75); box-shadow: none;
+  color: #fff3e0; text-shadow: 0 1px 2px rgba(0,0,0,.7); font-family: var(--hand);
+}
+.note.add:hover { color: #fff; border-color: #fff; background: rgba(40,15,5,.18); box-shadow: none; }
+.step .box { border-radius: 2px; }
+.step.ok .box { background: var(--ink); border-color: var(--ink); }
+
+/* ---------- 底部工具列：紅花梨木釘座（搭配 js/wood.js） ---------- */
+.dock-wrap { background: none; padding: 6px 16px 12px; }
+.hint { color: #f3e6d4; text-shadow: 0 1px 2px rgba(0,0,0,.85), 0 0 6px rgba(0,0,0,.5); }
+body.ws-open .dock-wrap { background: none; padding: 0 16px 8px; }
+.dock {
+  --head: 26px;                                        /* 木釘拔起來時的上方空間 */
+  --top-h: 46px; --face-h: 36px;
+  --hole-w: 30px; --hole-h: 12px; --hole-y: 23px;
+  --peg-w: 20px; --peg-len: 80px; --peg-up: 40px;
+  position: relative; display: flex; align-items: stretch; gap: 0; padding: 0 16px;
+  height: calc(var(--head) + var(--top-h) + var(--face-h)); max-width: 100%;
+  background: none; border-radius: 0; box-shadow: none; overflow: visible;
+}
+.dock .bar {
+  position: absolute; left: 0; right: 0; top: var(--head); height: var(--top-h); border-radius: 7px 7px 0 0;
+  background: linear-gradient(rgba(255,232,210,.1), rgba(255,232,210,.1)), var(--wood) url("tex/wood.jpg") 0 0 / 700px 315px;
+  box-shadow: inset 0 1px 0 rgba(255,222,200,.4), inset 0 2px 3px rgba(0,0,0,.18);
+}
+.dock .face {
+  position: absolute; z-index: 3; left: 0; right: 0; top: calc(var(--head) + var(--top-h)); height: var(--face-h); border-radius: 0 0 5px 5px;
+  background: linear-gradient(rgba(150,70,44,.4), rgba(120,52,32,.45)), #7a3420 url("tex/wood.jpg") -230px -300px / 700px 700px;
+  box-shadow: inset 0 2px 0 rgba(255,214,190,.5), inset 0 3px 1px rgba(0,0,0,.18), inset 0 -2px 0 rgba(0,0,0,.25), 0 18px 18px -8px rgba(0,0,0,.6);
+}
+.dock .dk {
+  position: relative; z-index: 4; display: block; flex: none; width: 86px; height: 100%; padding: 0; gap: 0;
+  background: none; border: 0; border-radius: 6px; transform: none !important;
+}
+.dock .dk .ic { display: none; }
+.dock .dk.on::after { content: none; }
+.dock .dk .lb {
+  position: absolute; left: 0; right: 0; top: calc(var(--head) + var(--top-h)); height: var(--face-h); line-height: var(--face-h);
+  text-align: center; white-space: nowrap; font-family: var(--hand); font-size: 15.5px; opacity: 1 !important; transform: none !important;
+}
+.dock .dk.peg-here .lb { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.dock .hole {
+  position: absolute; z-index: 1; left: 50%; top: calc(var(--head) + var(--hole-y) - var(--hole-h) / 2);
+  width: var(--hole-w); height: var(--hole-h); margin-left: calc(var(--hole-w) / -2); border-radius: 50%;
+  background: linear-gradient(#6a2f1a 0%, #3e170b 30%, #160604 58%, #060100 100%);
+  box-shadow: 0 1.5px 0 rgba(255,214,190,.55), 0 -1px 0 rgba(30,6,0,.45), inset 0 1px 2px rgba(0,0,0,.55);
+  transition: box-shadow .2s;
+}
+.dock .dk:hover .hole, .dock .dk:focus-visible .hole { box-shadow: 0 1.5px 0 rgba(255,226,206,.9), 0 -1px 0 rgba(30,6,0,.45), inset 0 1px 2px rgba(0,0,0,.55), 0 0 0 3px rgba(255,226,206,.18); }
+.dock .lip {
+  position: absolute; z-index: 3; left: 50%; top: calc(var(--head) + var(--hole-y)); width: calc(var(--hole-w) + 4px); margin-left: calc(var(--hole-w) / -2 - 2px);
+  height: calc(var(--top-h) - var(--hole-y));
+  background: linear-gradient(rgba(255,232,210,.1), rgba(255,232,210,.1)), var(--wood) url("tex/wood.jpg") 0 0 / 700px 315px;
+  pointer-events: none;
+}
+.dock .peg {
+  position: absolute; z-index: 2; left: 0; top: calc(var(--head) + var(--hole-y) - var(--peg-up));
+  width: var(--peg-w); height: var(--peg-len); pointer-events: none; will-change: transform;
+}
+.dock .peg .body { position: absolute; inset: calc(var(--peg-w) * .2) 0 0 0; border-radius: 0 0 50% 50% / 0 0 4px 4px; background: #7a321d url("tex/peg.jpg") 0 0 / 100% 100%; }
+.dock .peg .cap {
+  position: absolute; left: 0; top: 0; width: 100%; height: calc(var(--peg-w) * .42); border-radius: 50%;
+  background:
+    radial-gradient(ellipse at 38% 35%, rgba(255,226,204,.45), rgba(255,226,204,0) 55%),
+    repeating-radial-gradient(ellipse 100% 100% at 46% 56%, #a8573a 0 1.1px, #87402a 1.1px 2.2px);
+  box-shadow: inset 0 -1px 0 rgba(40,10,0,.55), 0 0 0 .5px rgba(50,15,5,.7);
+}
+.dock .peg-shadow {
+  position: absolute; z-index: 1; left: 0; top: calc(var(--head) + var(--hole-y) - 6px); width: calc(var(--peg-w) + 16px); height: 10px;
+  border-radius: 50%; background: rgba(25,6,0,.5); filter: blur(2.5px); pointer-events: none; opacity: .55;
+}
+@media (max-width: 1000px) { .dock .dk { width: 72px; } .dock .dk .lb { font-size: 14px; } }
+@media (max-width: 760px) {
+  /* 手機：十個孔放不下，木釘座可以左右滑；上方留空間給拔起來的木釘 */
+  .dock { --head: 40px; --top-h: 38px; --face-h: 32px; --hole-w: 22px; --hole-h: 9px; --hole-y: 19px; --peg-w: 15px; --peg-len: 64px; --peg-up: 32px;
+    padding: 0 8px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+  .dock .dk { width: 70px; }
+  .dock .dk .lb { font-size: 13.5px; }
+  .dock .bar, .dock .face { width: var(--board-w, 100%); right: auto; }
+}
+
+/* ---------- 工作區（工具在頁面裡開啟） ---------- */
+.ws-back, .ws-ic {
+  background: var(--wood); background-image: var(--veil), url("tex/wood.jpg"); background-size: auto, 700px 700px;
+  border: 1px solid rgba(40,8,2,.65); border-radius: 4px; font-family: var(--hand); font-weight: 400; font-size: 17px;
+  box-shadow: 0 3px 0 rgba(40,8,2,.6), inset 0 1px 0 rgba(255,214,190,.4);
+}
+.ws-ic { font-size: 20px; }
+.ws-ic:hover { color: var(--burn); background-color: var(--wood); filter: brightness(1.1); }
+.ws-tab {
+  background: #6e2c1a; background-image: linear-gradient(rgba(60,20,8,.35), rgba(60,20,8,.35)), url("tex/wood.jpg"); background-size: auto, 700px 700px;
+  color: #f6e6d2; text-shadow: 0 1px 1px rgba(0,0,0,.7); border-radius: 6px 6px 0 0; font-family: var(--serif);
+}
+.ws-tab:hover { background-color: #6e2c1a; filter: brightness(1.12); }
+.ws-tab[aria-selected="true"] { background: #f5eddc url("tex/paper.jpg") 0 0 / 300px auto; background-blend-mode: multiply; color: var(--ink); text-shadow: none; filter: none; }
+.ws-frames { border-radius: 0 4px 4px 4px; box-shadow: 0 12px 24px rgba(0,0,0,.55); }
+.ws-loading { background: #f5eddc url("tex/paper.jpg") 0 0 / 300px auto; background-blend-mode: multiply; color: #5b4a36; }
+
+/* ---------- 編輯視窗：宣紙 ---------- */
+dialog { background: #f5eddc url("tex/paper.jpg") 0 0 / 300px auto; background-blend-mode: multiply; border: 1px solid #c4ad86; border-radius: 4px; box-shadow: 0 30px 60px rgba(0,0,0,.55); }
+dialog::backdrop { background: rgba(30,12,5,.6); }
+dialog h2 { color: var(--ink); }
+dialog label { color: #5b4a36; }
+dialog input, dialog select { border: 1px solid #c4ad86; border-radius: 3px; background: #fffaf0; font-family: var(--serif); }
+dialog input:focus, dialog select:focus { border-color: #2f5350; box-shadow: 0 0 0 2px rgba(47,83,80,.25); }
+dialog fieldset.steps { border: 1px solid #c4ad86; border-radius: 3px; }
+.btn { background: var(--red); border: 1px solid #7d211b; border-radius: 3px; box-shadow: 0 3px 0 #6a1b16; font-family: var(--serif); }
+.btn:active { transform: translateY(2px); box-shadow: 0 1px 0 #6a1b16; }
+.btn.ghost { background: transparent; color: var(--ink); border-color: #b59a72; box-shadow: none; }
+.btn.ghost.danger { color: #9a1e14; border-color: #d9a79f; }
+.toast { background: #f5eddc url("tex/paper.jpg") 0 0 / 300px auto; background-blend-mode: multiply; border: 1px solid #c4ad86; border-radius: 3px; font-family: var(--serif); }
+
+@media (max-width: 640px) {
+  .board { width: calc(100% - 16px); margin-top: 12px; padding: 6px 10px 2px; border-width: 18px; }
+  .brand { font-size: 20px; padding: 2px 10px; margin-right: 10px; }
+  .lane-head { gap: 8px; padding-left: 10px; }
+  .lane-head b { font-size: 18px; }
+  .lane-head span { font-size: 12.5px; }
+  .lane-head .add-sm { font-size: 15px; margin-left: 0; padding: 0 4px; }
+}
